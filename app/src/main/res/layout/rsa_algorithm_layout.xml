@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootRsaLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Switch buttons container -->
+    <LinearLayout
+        android:id="@+id/switchContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/boxed_switch_background"
+        android:padding="4dp"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/encryptBtn"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="Encrypt"
+            android:textSize="16sp"
+            android:backgroundTint="@color/darkBlue"
+            android:textColor="@android:color/white"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/decryptBtn"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="Decrypt"
+            android:textSize="16sp"
+            android:backgroundTint="@android:color/white"
+            android:textColor="@color/grayIcon"
+            android:stateListAnimator="@null" />
+    </LinearLayout>
+
+    <!-- Fragment container for encrypt/decrypt fragments -->
+    <FrameLayout
+        android:id="@+id/rsaFragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

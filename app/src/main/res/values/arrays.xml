@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cipher_options">
+        <item>Caesar Cipher</item>
+        <item>RSA Algorithm</item>
+    </string-array>
+
+    <string-array name="huffman_result_options">
+        <item>Main Result</item>
+        <item>Code Table</item>
+        <item>Frequency Table</item>
+        <item>Tree Construction</item>
+        <item>Encode</item>
+        <item>Decode</item>
+    </string-array>
+</resources>

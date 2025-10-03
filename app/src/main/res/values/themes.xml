@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IRKL_Repository" parent="Theme.Material3.DayNight.NoActionBar" >
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="bottomNavigationStyle">@style/Widget.IRKL.BottomNavigationView</item>
+    </style>
+
+    <style name="Widget.IRKL.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/white</item>
+        <item name="itemIconTint">@color/grayIcon</item>
+        <item name="itemTextColor">@color/grayIcon</item>
+    </style>
+</resources>

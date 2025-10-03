@@ -1,0 +1,1 @@
+This app is a tool for all IRK Laboratory needs. The app was designed to make references more accessible with a search feature and to make learning Computer Science easier with a utility section that's filled with various tools that help solve various CS Problems.

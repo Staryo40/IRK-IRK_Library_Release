@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <!-- INPUT SECTION-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:id="@+id/switchContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/boxed_switch_background"
+            android:padding="4dp"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/bruteForceBtn"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="Brute Force"
+                android:textSize="16sp"
+                android:backgroundTint="@color/darkBlue"
+                android:textColor="@android:color/white"
+                android:stateListAnimator="@null" />
+
+            <Button
+                android:id="@+id/divideNConquerBtn"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="Divide &amp; Conquer"
+                android:textSize="16sp"
+                android:backgroundTint="@android:color/white"
+                android:textColor="@color/grayIcon"
+                android:stateListAnimator="@null" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:hint="Variable Number">
+
+                <AutoCompleteTextView
+                    android:id="@+id/variableNumberSelector"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <!-- Dynamic Matrix -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:id="@+id/matrixInputContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cramerRuleExecutionBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Execute Cramer's Rule"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/darkBlue" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp" />
+    </LinearLayout>
+
+    <!-- OUTPUT SECTION-->
+    <LinearLayout
+        android:id="@+id/outputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:orientation="vertical">
+
+        <TableLayout
+            android:id="@+id/outputTable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1"
+            android:paddingBottom="12dp">
+
+            <TableRow>
+                <TextView
+                    android:text="Determinant: "
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/determinantResult"
+                    android:textSize="18sp" />
+            </TableRow>
+        </TableLayout>
+
+        <TextView
+            android:id="@+id/determinantDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:text="Variable Determinants: "
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingEnd="8dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <TableLayout
+            android:id="@+id/variableDeterminantTable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1,2">
+        </TableLayout>
+
+        <TextView
+            android:id="@+id/varDeterminantDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="*Variable determinants were calculated by switching the variable column with the constants column (last column) and recalculating the determinant"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:text="Variable Solutions: "
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingEnd="8dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <TableLayout
+            android:id="@+id/variableSolutionTable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1,2">
+        </TableLayout>
+
+        <TextView
+            android:id="@+id/varSolutionDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="*Variable solutions were calculated by dividing their variable determinants by the matrix original determinant (Dx/D)"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp" />
+
+        <ProgressBar
+            android:id="@+id/progressSpinner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            style="?android:attr/progressBarStyleLarge" />
+    </LinearLayout>
+</LinearLayout>

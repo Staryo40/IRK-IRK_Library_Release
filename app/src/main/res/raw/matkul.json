@@ -1,0 +1,744 @@
+[
+    {
+        "title": "Matematika Diskrit",
+        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/matdis.htm",
+        "years": [
+            {
+                "title": "Semester II Tahun 2024/2025",
+                "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/matdis24-25-2.htm",
+                "slides": [
+                    {
+                        "title": "Pengantar Matematika Diskrit",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/00-Pengantar-Matematika-Diskrit-2025.pdf"
+                    },
+                    {
+                        "title": "Logika",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\01-Logika-2024.pdf"
+                    },
+                    {
+                        "title": "Himpunan ( bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/02-Himpunan(2025)-1.pdf"
+                    },
+                    {
+                        "title": "Himpunan ( bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/03-Himpunan(2025)-2.pdf"
+                    },
+                    {
+                        "title": "Himpunan ( bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/04-Himpunan(2025)-3.pdf"
+                    },
+                    {
+                        "title": "Relasi dan fungsi (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\05-Relasi-dan-Fungsi-Bagian1-(2024).pdf"
+                    },
+                    {
+                        "title": "Relasi dan Fungsi (Bagian 2: Relasi inversi, komposisi relasi, relasi n-ary, fungsi)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\06-Relasi-dan-Fungsi-Bagian2-(2024).pdf"
+                    },
+                    {
+                        "title": "Relasi dan Fungsi (Bagian 3: fungsi khusus, relasi kesetaraan, relasi pengurutan parsial, dan klosur relasi)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\07-Relasi-dan-Fungsi-Bagian3-(2024).pdf"
+                    },
+                    {
+                        "title": "Induksi matematika (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\08-Induksi-matematik-bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Induksi matematika (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\09-Induksi-matematik-bagian2-2024.pdf"
+                    },
+                    {
+                        "title": "Aljabar Boolean (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\12-Aljabar-Boolean-(2024)-bagian1.pdf"
+                    },
+                    {
+                        "title": "Aljabar Boolean (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\13-Aljabar-Boolean-(2024)-bagian2.pdf"
+                    },
+                    {
+                        "title": "Aljabar Boolean (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\14-Aljabar-Boolean-(2024)-bagian3.pdf"
+                    },
+                    {
+                        "title": "Deretan, rekursi, dan relasi rekurens (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\10-Deretan, rekursi-dan-relasi-rekurens-(Bagian1)-2024.pdf"
+                    },
+                    {
+                        "title": "Deretan, rekursi, dan relasi rekurens (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\11-Deretan, rekursi-dan-relasi-rekurens-(Bagian2)-2024.pdf"
+                    },
+                    {
+                        "title": "Teori Bilangan (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\15-Teori-Bilangan-Bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Teori Bilangan (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\16-Teori-Bilangan-Bagian2-2024.pdf"
+                    },
+                    {
+                        "title": "Teori Bilangan (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\17-Teori-Bilangan-Bagian3-2024.pdf"
+                    },
+                    {
+                        "title": "Kombinatorika (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\18-Kombinatorika-Bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Kombinatorika (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\19-Kombinatorika-Bagian2-2024.pdf"
+                    },
+                    {
+                        "title": "Graf (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\20-Graf-Bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Graf (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\21-Graf-Bagian2-2024.pdf"
+                    },
+                    {
+                        "title": "Graf (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\22-Graf-Bagian3-2024.pdf"
+                    },
+                    {
+                        "title": "Pohon (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\23-Pohon-Bag1-2024.pdf"
+                    },
+                    {
+                        "title": "Pohon (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\24-Pohon-Bag2-2024.pdf"
+                    },
+                    {
+                        "title": "Kompleksitas algoritma (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\25-Kompleksitas-Algoritma-Bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Kompleksitas algoritma (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/..\\2024-2025\\26-Kompleksitas-Algoritma-Bagian2-2024.pdf"
+                    }
+                ]
+            },
+            {
+                "title": "Semester I Tahun 2024/2025",
+                "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/matdis24-25.htm",
+                "slides": [
+                    {
+                        "title": "Pengantar Matematika Diskrit",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/00-Pengantar-Matematika-Diskrit-2024.pdf"
+                    },
+                    {
+                        "title": "Logika",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/01-Logika-2024.pdf"
+                    },
+                    {
+                        "title": "Himpunnan ( bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/02-Himpunan(2024)-1.pdf"
+                    },
+                    {
+                        "title": "Himpunnan ( bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/03-Himpunan(2024)-2.pdf"
+                    },
+                    {
+                        "title": "Himpunnan ( bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/04-Himpunan(2024)-3.pdf"
+                    },
+                    {
+                        "title": "Relasi dan fungsi (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/05-Relasi-dan-Fungsi-Bagian1-(2024).pdf"
+                    },
+                    {
+                        "title": "Relasi dan Fungsi (Bagian 2: Relasi inversi, komposisi relasi, relasi n-ary, fungsi)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/06-Relasi-dan-Fungsi-Bagian2-(2024).pdf"
+                    },
+                    {
+                        "title": "Relasi dan Fungsi (Bagian 3: fungsi khusus, relasi kesetaraan, relasi pengurutan parsial, dan klosur relasi)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/07-Relasi-dan-Fungsi-Bagian3-(2024).pdf"
+                    },
+                    {
+                        "title": "Induksi matematika (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/08-Induksi-matematik-bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Induksi matematika (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/09-Induksi-matematik-bagian2-2024.pdf"
+                    },
+                    {
+                        "title": "Deretan, rekursi, dan relasi rekurens (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/10-Deretan, rekursi-dan-relasi-rekurens-(Bagian1)-2024.pdf"
+                    },
+                    {
+                        "title": "Deretan, rekursi, dan relasi rekurens (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/11-Deretan, rekursi-dan-relasi-rekurens-(Bagian2)-2024.pdf"
+                    },
+                    {
+                        "title": "Aljabar Boolean (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/12-Aljabar-Boolean-(2024)-bagian1.pdf"
+                    },
+                    {
+                        "title": "Aljabar Boolean (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/13-Aljabar-Boolean-(2024)-bagian2.pdf"
+                    },
+                    {
+                        "title": "Aljabar Boolean (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/14-Aljabar-Boolean-(2024)-bagian3.pdf"
+                    },
+                    {
+                        "title": "Teori Bilangan (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/15-Teori-Bilangan-Bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Teori Bilangan (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/16-Teori-Bilangan-Bagian2-2024.pdf"
+                    },
+                    {
+                        "title": "Teori Bilangan (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/17-Teori-Bilangan-Bagian3-2024.pdf"
+                    },
+                    {
+                        "title": "Kombinatorika (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/18-Kombinatorika-Bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Kombinatorika (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/19-Kombinatorika-Bagian2-2024.pdf"
+                    },
+                    {
+                        "title": "Graf (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/20-Graf-Bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Graf (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/21-Graf-Bagian2-2024.pdf"
+                    },
+                    {
+                        "title": "Graf (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/22-Graf-Bagian3-2024.pdf"
+                    },
+                    {
+                        "title": "Pohon (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/23-Pohon-Bag1-2024.pdf"
+                    },
+                    {
+                        "title": "Pohon (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/24-Pohon-Bag2-2024.pdf"
+                    },
+                    {
+                        "title": "Kompleksitas algoritma (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/25-Kompleksitas-Algoritma-Bagian1-2024.pdf"
+                    },
+                    {
+                        "title": "Kompleksitas algoritma (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025/26-Kompleksitas-Algoritma-Bagian2-2024.pdf"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "title": "Aljabar Linier dan Geometri",
+        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/algeo.htm",
+        "years": [
+            {
+                "title": "Semester I Tahun 2024/2025",
+                "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/algeo24-25.htm",
+                "slides": [
+                    {
+                        "title": "Pengantar Aljabar Linier dan Geometri (2024)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/Algeo-00-Pengantar-Aljabar-Geometri-(2024).pdf"
+                    },
+                    {
+                        "title": "Review matriks",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-01-Review-Matriks-2023.pdf"
+                    },
+                    {
+                        "title": "Matriks eselon",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-02-Matriks-Eselon-2023.pdf"
+                    },
+                    {
+                        "title": "Sistem persamaan linier (Bagian 1: Metode eliminasi Gauss)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-03-Sistem-Persamaan-Linier-2023.pdf"
+                    },
+                    {
+                        "title": "Sistem persamaan linier (Bagian 2: Tiga kemungkinan solusi sistem persamaan linier",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-04-Tiga-Kemungkinan-Solusi-SPL-2023.pdf"
+                    },
+                    {
+                        "title": "Sistem persamaan linier (Bagian 3: Metode eliminasi Gauss-Jordan)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-05-Sistem-Persamaan-Linier-2-2023.pdf"
+                    },
+                    {
+                        "title": "Contoh-contoh pemodelan sistem persamaan linier dalam dunia nyata dan sains",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-06-Aplikasi-SPL-1-2023.pdf"
+                    },
+                    {
+                        "title": "Contoh aplikasi eliminasi Gauss di dalam metode numerik",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-07-Aplikasi-SPL-2-2023.pdf"
+                    },
+                    {
+                        "title": "Pengantar pemrograman dengan Bahasa Java",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/Algeo-10-Pengantar-Pemrograman-dengan-Bahasa-Java-2024.pdf"
+                    },
+                    {
+                        "title": "Vektor di ruang Euclidean (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/Algeo-11-Vektor-di-Ruang-Euclidean-Bag1-2024.pdf"
+                    },
+                    {
+                        "title": "Vektor di ruang Euclidean (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-12-Vektor-di-Ruang-Euclidean-Bag2-2023.pdf"
+                    },
+                    {
+                        "title": "Vektor di ruang Euclidean (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-13-Vektor-di-Ruang-Euclidean-Bag3-2023.pdf"
+                    },
+                    {
+                        "title": "Aplikasi dot product pada information retrieval",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-14-Aplikasi-dot-product-pada-IR-2023.pdf"
+                    },
+                    {
+                        "title": "Ruang vektor umum (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-15-Ruang-vektor-umum-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Ruang vektor umum (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-16-Ruang-vektor-umum-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Ruang vektor umum (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-17-Ruang-vektor-umum-Bagian3-2023.pdf"
+                    },
+                    {
+                        "title": "Ruang vektor umum (Bagian 4)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-18-Ruang-vektor-umum-Bagian4-2023.pdf"
+                    },
+                    {
+                        "title": "Nilai Eigen dan Vektor Eigen (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-19-Nilai-Eigen-dan-Vektor-Eigen-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Nilai Eigen dan Vektor Eigen (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-20-Nilai-Eigen-dan-Vektor-Eigen-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Singular Value Decomposition (SVD) (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-21-Singular-value-decomposition-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Singular Value Decomposition (SVD) (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-22-Singular-value-decomposition-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Dekomposisi LU",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-23-Dekomposisi-LU-2023.pdf"
+                    },
+                    {
+                        "title": "Dekomposisi QR",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/Algeo-23b-Dekomposisi-QR-2024.pdf"
+                    },
+                    {
+                        "title": "Aljabar kompleks",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-24-Aljabar-Kompleks-2023.pdf"
+                    },
+                    {
+                        "title": "Aljabar quaternion (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-25-Aljabar-Quaternion-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Aljabar geometri (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-27-Aljabar-Geometri-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Aljabar geometri (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-28-Aljabar-Geometri-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Perkalian geometri (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-29-Perkalian-Geometri-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Perkalian geometri (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-30-Perkalian-Geometri-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Pembahasan soal aljabar geometri dan perkalian geometri",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2024-2025/..\\2023-2024\\Algeo-31-Pembahasan-Soal-Aljabar-dan-Perkalian-Geometri.pdf"
+                    }
+                ]
+            },
+            {
+                "title": "Semester I Tahun 2023/2024",
+                "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/algeo23-24.htm",
+                "slides": [
+                    {
+                        "title": "Pengantar Aljabar Linier dan Geometri (2023)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-00-Pengantar-Aljabar-Geometri-(2023).pdf"
+                    },
+                    {
+                        "title": "Review matriks",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-01-Review-Matriks-2023.pdf"
+                    },
+                    {
+                        "title": "Matriks eselon",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-02-Matriks-Eselon-2023.pdf"
+                    },
+                    {
+                        "title": "Sistem persamaan linier (Bagian 1: Metode eliminasi Gauss)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-03-Sistem-Persamaan-Linier-2023.pdf"
+                    },
+                    {
+                        "title": "Sistem persamaan linier (Bagian 2: Tiga kemungkinan solusi sistem persamaan linier",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-04-Tiga-Kemungkinan-Solusi-SPL-2023.pdf"
+                    },
+                    {
+                        "title": "Sistem persamaan linier (Bagian 3: Metode eliminasi Gauss-Jordan)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-05-Sistem-Persamaan-Linier-2023.pdf"
+                    },
+                    {
+                        "title": "Contoh-contoh pemodelan sistem persamaan linier dalam dunia nyatad dan sains",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-06-Aplikasi-SPL-1-2023.pdf"
+                    },
+                    {
+                        "title": "Contoh aplikasi eliminasi Gauss di dalam metode numerik",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-07-Aplikasi-SPL-2-2023.pdf"
+                    },
+                    {
+                        "title": "Determinan (Bagian 1: menghitung determinan dengan reduksi baris)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-08-Determinan-bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Determinan (Bagian 2: menghitung determinan dengan ekspansi kofaktor)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-09-Determinan-bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Pengantar pemrograman dengan Bahasa Java",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-10-Pengantar-Pemrograman-dengan-Bahasa-Java-2023.pdf"
+                    },
+                    {
+                        "title": "Vektor di ruang Euclidean (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-11-Vektor-di-Ruang-Euclidean-Bag1-2023.pdf"
+                    },
+                    {
+                        "title": "Vektor di ruang Euclidean (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-12-Vektor-di-Ruang-Euclidean-Bag2-2023.pdf"
+                    },
+                    {
+                        "title": "Vektor di ruang Euclidean (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-13-Vektor-di-Ruang-Euclidean-Bag3-2023.pdf"
+                    },
+                    {
+                        "title": "Aplikasi dot product pada information retrieval",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-14-Aplikasi-dot-product-pada-IR-2023.pdf"
+                    },
+                    {
+                        "title": "Ruang vektor umum (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-15-Ruang-vektor-umum-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Ruang vektor umum (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-16-Ruang-vektor-umum-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Ruang vektor umum (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-17-Ruang-vektor-umum-Bagian3-2023.pdf"
+                    },
+                    {
+                        "title": "Ruang vektor umum (Bagian 4)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-18-Ruang-vektor-umum-Bagian4-2023.pdf"
+                    },
+                    {
+                        "title": "Nilai Eigen dan Vektor Eigen (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-19-Nilai-Eigen-dan-Vektor-Eigen-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Nilai Eigen dan Vektor Eigen (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-20-Nilai-Eigen-dan-Vektor-Eigen-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Singular Value Decomposition (SVD) (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-21-Singular-value-decomposition-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Singular Value Decomposition (SVD) (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-22-Singular-value-decomposition-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Dekomposisi LU",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-23-Dekomposisi-LU-2023.pdf"
+                    },
+                    {
+                        "title": "Aljabar kompleks",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-24-Aljabar-Kompleks-2023.pdf"
+                    },
+                    {
+                        "title": "Aljabar quaternion (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-25-Aljabar-Quaternion-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Aljabar quaternion (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-26-Aljabar-Quaternion-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Aljabar geometri (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-27-Aljabar-Geometri-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Aljabar geometri (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-28-Aljabar-Geometri-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Perkalian geometri (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-29-Perkalian-Geometri-Bagian1-2023.pdf"
+                    },
+                    {
+                        "title": "Perkalian geometri (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-30-Perkalian-Geometri-Bagian2-2023.pdf"
+                    },
+                    {
+                        "title": "Pembahasan soal aljabar geometri dan perkalian geometri",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2023-2024/Algeo-31-Pembahasan-Soal-Aljabar-dan-Perkalian-Geometri.pdf"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "title": "Strategi Algoritma",
+        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/stmik.htm",
+        "years": [
+            {
+                "title": "Semester II Tahun 2024/2025",
+                "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/stima24-25.htm",
+                "slides": [
+                    {
+                        "title": "Pengantar Strategi Algoritma",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/01-Pengantar-Strategi-Algoritma-(2025).pdf"
+                    },
+                    {
+                        "title": "Algoritma Brute Force (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/02-Algoritma-Brute-Force-(2025)-Bag1.pdf"
+                    },
+                    {
+                        "title": "Algoritma Brute Force (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/03-Algoritma-Brute-Force-(2025)-Bag2.pdf"
+                    },
+                    {
+                        "title": "Algoritma Greedy (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/04-Algoritma-Greedy-(2025)-Bag1.pdf"
+                    },
+                    {
+                        "title": "Algoritma Greedy (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/05-Algoritma-Greedy-(2025)-Bag2.pdf"
+                    },
+                    {
+                        "title": "Algoritma Greedy (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/06-Algoritma-Greedy-(2025)-Bag3.pdf"
+                    },
+                    {
+                        "title": "Algoritma Divide and Conquer (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/07-Algoritma-Divide-and-Conquer-(2025)-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Algoritma Divide and Conquer (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/08-Algoritma-Divide-and-Conquer-(2025)-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Algoritma Divide and Conquer (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/09-Algoritma-Divide-and-Conquer-(2025)-Bagian3.pdf"
+                    },
+                    {
+                        "title": "Algoritma Divide and Conquer (Bagian 4)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/10-Algoritma-Divide-and-Conquer-(2025)-Bagian4.pdf"
+                    },
+                    {
+                        "title": "Algoritma Decrease and Conquer (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/11-Algoritma-Decrease-and-Conquer-2025-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Algoritma Decrease and Conquer (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/12-Algoritma-Decrease-and-Conquer-2025-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Breadth First Search (BFS) dan Depth First Search (DFS) - Bagian 1",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/13-BFS-DFS-(2025)-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Breadth First Search (BFS) dan Depth First Search (DFS) - Bagian 2",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/14-BFS-DFS-(2025)-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Algoritma runut-balik (backtracking) (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/15-Algoritma-backtracking-(2025)-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Algoritma runut-balik (backtracking) (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/16-Algoritma-backtracking-(2025)-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Algoritma branch and bound (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/17-Algoritma-Branch-and-Bound-(2025)-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Algoritma branch and bound (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/18-Algoritma-Branch-and-Bound-(2025)-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Algoritma branch and bound (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/19-Algoritma-Branch-and-Bound-(2025)-Bagian3.pdf"
+                    },
+                    {
+                        "title": "Algoritma branch and bound (Bagian 4)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/20-Algoritma-Branch-and-Bound-(2025)-Bagian4.pdf"
+                    },
+                    {
+                        "title": "Penentuan rute (Route/Path Planning) - Bagian 1",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/21-Route-Planning-(2025)-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Penentuan rute (Route/Path Planning) - Bagian 2",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/22-Route-Planning-(2025)-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Pencocokan string (string matching) dengan algoritma brute force, KMP, Boyer-Moore",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/23-Pencocokan-string-(2025).pdf"
+                    },
+                    {
+                        "title": "Pencocokan string dengan regular expression (regex)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/24-String-Matching-dengan-Regex-(2025).pdf"
+                    },
+                    {
+                        "title": "Program Dinamis (Dynamic Programming) - Bagian 1",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/25-Program-Dinamis-(2025)-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Program Dinamis (Dynamic Programming) - Bagian 2",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/26-Program-Dinamis-(2025)-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Teori P, NP, dan NP-Complete (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/..\\2019-2020\\Teori-P-NP-dan-NPC-(Bagian 1).pdf"
+                    },
+                    {
+                        "title": "Teori P, NP, dan NP-Complete (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2024-2025/..\\2019-2020\\Teori-P-NP-dan-NPC-(Bagian 2).pdf"
+                    }
+                ]
+            },
+            {
+                "title": "Semester II Tahun 2023/2024",
+                "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/stima23-24.htm",
+                "slides": [
+                    {
+                        "title": "Pengantar Strategi Algoritma",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/Pengantar-Strategi-Algoritma-(2024).pdf"
+                    },
+                    {
+                        "title": "Algoritma Brute Force (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2021-2022\\Algoritma-Brute-Force-(2022)-Bag1.pdf"
+                    },
+                    {
+                        "title": "Algoritma Brute Force (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2021-2022\\Algoritma-Brute-Force-(2022)-Bag2.pdf"
+                    },
+                    {
+                        "title": "Algoritma Greedy (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Algoritma-Greedy-(2021)-Bag1.pdf"
+                    },
+                    {
+                        "title": "Algoritma Greedy (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Algoritma-Greedy-(2021)-Bag2.pdf"
+                    },
+                    {
+                        "title": "Algoritma Greedy (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2021-2022\\Algoritma-Greedy-(2022)-Bag3.pdf"
+                    },
+                    {
+                        "title": "Algoritma Divide and Conquer (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/Algoritma-Divide-and-Conquer-(2024)-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Algoritma Divide and Conquer (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/Algoritma-Divide-and-Conquer-(2024)-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Algoritma Divide and Conquer (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/Algoritma-Divide-and-Conquer-(2024)-Bagian3.pdf"
+                    },
+                    {
+                        "title": "Algoritma Divide and Conquer (Bagian 4)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/Algoritma-Divide-and-Conquer-(2024)-Bagian4.pdf"
+                    },
+                    {
+                        "title": "Algoritma Decresae and Conquer (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/Algoritma-Decrease-and-Conquer-2024-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Algoritma Decrease and Conquer (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/Algoritma-Decrease-and-Conquer-2024-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Breadth First Search (BFS) dan Depth First Search (DFS) (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/BFS-DFS-2021-Bag1-2024.pdf"
+                    },
+                    {
+                        "title": "Breadth First Search (BFS) dan Depth First Search (DFS) (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\BFS-DFS-2021-Bag2.pdf"
+                    },
+                    {
+                        "title": "Algoritma runut-balik (backtracking) (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Algoritma-backtracking-2021-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Algoritma runut-balik (backtracking) (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Algoritma-backtracking-2021-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Algoritma branch and bound (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Algoritma-Branch-and-Bound-2021-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Algoritma branch and bound (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Algoritma-Branchand-Bound-2021-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Algoritma branch and bound (Bagian 3)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Algoritma-Branchand-Bound-2021-Bagian3.pdf"
+                    },
+                    {
+                        "title": "Algoritma branch and bound (Bagian 4)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2021-2022\\Algoritma-Branchand-Bound-2022-Bagian4.pdf"
+                    },
+                    {
+                        "title": "Penentuan rute (Route/Path Planning) - Bagian 1",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Route-Planning-Bagian1-2021.pdf"
+                    },
+                    {
+                        "title": "Penentuan rute (Route/Path Planning) - Bagian 2",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Route-Planning-Bagian2-2021.pdf"
+                    },
+                    {
+                        "title": "Pencocokan string (String matching/pattern matching)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Pencocokan-string-2021.pdf"
+                    },
+                    {
+                        "title": "Pencocokan string dengan Regular Expression (Regex)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2022-2023/String-Matching-dengan-Regex-2019.pdf"
+                    },
+                    {
+                        "title": "Program Dinamis (Dynamic Programming) - Bagian 1",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Program-Dinamis-2020-Bagian1.pdf"
+                    },
+                    {
+                        "title": "Program Dinamis (Dynamic Programming) - Bagian 2",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2020-2021\\Program-Dinamis-2020-Bagian2.pdf"
+                    },
+                    {
+                        "title": "Teori P, NP, dan NP-Complete (Bagian 1)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2019-2020\\Teori-P-NP-dan-NPC-(Bagian 1).pdf"
+                    },
+                    {
+                        "title": "Teori P, NP, dan NP-Complete (Bagian 2)",
+                        "link": "https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2023-2024/..\\2019-2020\\Teori-P-NP-dan-NPC-(Bagian 2).pdf"
+                    }
+                ]
+            }
+        ]
+    }
+]

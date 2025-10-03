@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <TableLayout
+        android:id="@+id/outputCompressionTable"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1"
+        android:paddingBottom="12dp">
+
+        <TableRow>
+            <TextView
+                android:text="Original size: "
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingEnd="8dp" />
+            <TextView
+                android:id="@+id/originalSizeText"
+                android:textSize="18sp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="Compressed size: "
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingEnd="8dp" />
+            <TextView
+                android:id="@+id/compressionSizeText"
+                android:textSize="18sp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="Compression Rate: "
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingEnd="8dp" />
+            <TextView
+                android:id="@+id/compressionRateText"
+                android:textSize="18sp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="Encoded text: "
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingEnd="8dp" />
+            <TextView
+                android:id="@+id/encodedTextField"
+                android:textSize="18sp"
+                android:layout_weight="1" />
+        </TableRow>
+    </TableLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/copyResultBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Copy to clipboard"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/darkBlue" />
+    </LinearLayout>
+
+</LinearLayout>

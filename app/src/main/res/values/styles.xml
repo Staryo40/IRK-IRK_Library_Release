@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomBottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <!-- Adjust top/bottom padding for icons/text -->
+        <item name="itemIconSize">24dp</item>
+        <item name="itemIconPadding">0dp</item>
+        <item name="itemTextAppearanceActive">@style/BottomNavText</item>
+        <item name="itemTextAppearanceInactive">@style/BottomNavText</item>
+    </style>
+
+    <style name="BottomNavText" parent="@style/TextAppearance.MaterialComponents.Caption">
+        <item name="android:lineSpacingExtra">0dp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+</resources>
